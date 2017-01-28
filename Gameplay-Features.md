@@ -1,1 +1,1 @@
-This is the page for creating Group Creation Features.
+This is the page for creating Gameplay Features. This refers to the user experience of picking games and the expected outcome of them.
