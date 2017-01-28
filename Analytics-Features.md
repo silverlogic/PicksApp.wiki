@@ -1,0 +1,1 @@
+This is the page for creating Analytics Features. This refers to the user experience of a user looking at statistics related to how games are being picked in a number of ways and contexts.
