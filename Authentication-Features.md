@@ -1,3 +1,5 @@
+This is the page for creating Authentication Features. This refers to the user experience of creating an account for playing the game.
+
 - [ ] a user can create an account with their either their email **or** phone number
 - [ ] a user can click a button to reset their password 
 - [ ] a user can create an account with their twitter profile via OAuth
