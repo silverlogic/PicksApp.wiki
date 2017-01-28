@@ -1,0 +1,1 @@
+This is the page for creating Game Review Features. This refers to the user experience of reviewing how a set of picks look after games are complete, and reviewing how each person in the group performed for a given period of time.
