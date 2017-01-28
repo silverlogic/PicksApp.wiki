@@ -1,0 +1,1 @@
+This is the page for creating Administration Features. This refers to the admin experience of what administrators of the application will be able to do throughout the application.
