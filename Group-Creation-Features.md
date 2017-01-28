@@ -1,1 +1,1 @@
-This is the page for creating Group Creation Features.
+This is the page for creating Group Creation Features. This refers to the user experience of creating a group of people that will play the game with you either for the week, or throughout the season.
